@@ -1,0 +1,15 @@
+Explicit depth-4 counterexample verified.
+Triangle histogram: {'1': 24, '2': 21}
+Induced path witness: [21, 9, 3, 0, 1, 5, 13, 29]
+
+Family checks:
+h=2: n=9, avg=8/3, F=3, t=4, bound=3/2, gap=-5/2
+h=3: n=21, avg=20/7, F=9, t=6, bound=9/2, gap=-3/2
+h=4: n=45, avg=44/15, F=21, t=8, bound=21/2, gap=5/2
+h=5: n=93, avg=92/31, F=45, t=10, bound=45/2, gap=25/2
+h=6: n=189, avg=188/63, F=93, t=12, bound=93/2, gap=69/2
+h=7: n=381, avg=380/127, F=189, t=14, bound=189/2, gap=161/2
+h=8: n=765, avg=764/255, F=381, t=16, bound=381/2, gap=349/2
+h=9: n=1533, avg=1532/511, F=765, t=18, bound=765/2, gap=729/2
+
+All exact checks passed. The upper bound uses the structural lemma.
